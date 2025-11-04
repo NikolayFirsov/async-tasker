@@ -3,15 +3,15 @@
 Сервис для асинхронной обработки задач.
 
 ## Технологии
-- FastAPI;
-- OpenAPI (Swagger);
-- SQLAlchemy;
-- Alembic;
-- PostgreSQL;
-- RabbitMQ;
+- FastAPI
+- OpenAPI (Swagger)
+- SQLAlchemy
+- Alembic
+- PostgreSQL
+- RabbitMQ
 
 ### Требования:
-- Python (3.10+);
+- Python (3.10+)
 - Docker и Docker Compose
 
 
