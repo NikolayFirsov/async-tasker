@@ -1,0 +1,20 @@
+[run]
+omit =
+    */tests/*
+    */__init__.py
+    */alembic/*
+branch = True
+
+[report]
+exclude_lines =
+    from
+    import
+    def __init__
+    logger = setup_logger
+    rabbitmq = RabbitMQ()
+    router = APIRouter()
+
+
+ignore_errors = True
+show_missing = True
+skip_empty = True
